@@ -1,0 +1,2 @@
+# Rule files carry fingerprints and meaningful trailing spaces: keep bytes as they are.
+*.md text eol=lf
