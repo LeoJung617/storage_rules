@@ -1,6 +1,6 @@
 # storage_rules
 
-> **In English.** A rulebook for keeping personal documents in order, whichever storage holds them (a cloud drive, a local folder, anything with files and folders) and whoever does the filing (you or any AI agent). People drop files in an inbox without caring about format; agents file them, give each document a permanent id, and keep its change history inside the document. There is one core rulebook that everyone follows, plus small custom files for what differs per storage or service. The rules are in Korean. To set it up, ask your agent to read [AGENT_SETUP.md](AGENT_SETUP.md).
+> **In English.** A rulebook for keeping personal documents in order, whichever storage holds them (a cloud drive, a local folder, anything with files and folders) and whoever does the filing (you or any AI agent). People drop files in an inbox without caring about format; agents file them, give each document a permanent id, and keep its change history inside the document. There is one core rulebook that everyone follows, plus small custom files for what differs per storage or service. The rules are in Korean. To set it up, ask your agent to read [AGENT_SETUP.md](AGENT_SETUP.md). License: MIT.
 
 사람과 AI 에이전트가 **어떤 저장소에서든 같은 방식으로 문서를 정리하고 찾아 쓰게 하는 규칙**입니다. 구글 드라이브, 다른 클라우드, 내 컴퓨터 폴더 어디든 파일과 폴더만 있으면 쓸 수 있습니다.
 
@@ -41,3 +41,7 @@ https://github.com/LeoJung617/storage_rules 의 AGENT_SETUP.md를 읽고, 내 �
 - 특정 저장소나 서비스 이름이 필요한 내용은 원천 규칙이 아니라 `custom/`에 씁니다.
 - 원천 규칙은 사람이 정한 것만 바꿉니다. 고친 내용은 그 문서 맨 끝 `## Changes`에 남기고, 판 번호는 원천 규칙 7장을 따릅니다.
 - 이 저장소에는 규칙만 둡니다. 실제 문서, 개인정보, 키는 올리지 않습니다.
+
+## 라이선스
+
+[MIT](LICENSE). 누구나 자유롭게 쓰고 고치고 나눌 수 있습니다.
