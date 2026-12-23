@@ -12,7 +12,8 @@ Instructions for an AI agent installing these rules into a person's storage. Tal
 4. Create the missing folders. Do not move, rename or edit anything that already exists.
 5. Copy `rules/CORE_RULES.md` and the chosen custom files into `_rules/`, all in that one folder, byte for byte.
 6. Compare the copies with the originals and report the result.
-7. Tell the person how to begin: put anything in `inbox/`, then ask an agent to read `_rules/` and process the inbox.
+7. Offer to add the one-line pointer from section 1 of the core rules to the instructions your tool always loads, and ask the person to add it for every other agent they use. Append only; never overwrite existing instructions.
+8. Tell the person how to begin: put anything in `inbox/`, then ask an agent to read `_rules/` and process the inbox.
 
 If the storage needs a rule that no custom file covers, propose a new `custom-<topic>.md` in the format of section 6 of the core rules. Never put it in the core rules.
 

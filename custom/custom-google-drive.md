@@ -2,7 +2,7 @@
 id: 01MAABPXSGJW6PFMABGNA40DVY  
 created: 2026-12-20  
 endorsement: ai  
-core_version: 2.0  
+core_version: 3.0  
 applies_when: "storage: google-drive"  
 
 ---
@@ -12,7 +12,8 @@ applies_when: "storage: google-drive"
 ## 더하는 것
 
 - **파일 옮기기와 inbox 처리는 PC의 드라이브 폴더(예: `G:\내 드라이브`)를 쓰는 에이전트로 한다.** 클라우드 드라이브 커넥터는 사람이 만든 파일을 옮기거나 고치지 못하는 경우가 많다. 커넥터로 할 때는 파일마다 이동·수정 가능 여부를 먼저 확인하고, 안 되는 파일은 건너뛰고 목록을 사람에게 알린다.
-- **구글 문서·시트·슬라이드**는 `.md`로 바꾸지 않는다. 머리말 코드 블록은 본문 맨 위에, `## Changes`는 맨 끝에 글자로 쓴다. 쓸 수 없으면 원천 규칙의 짝 파일(`.meta.md`)을 쓴다.
+- **구글 문서·시트·슬라이드**는 `.md`로 바꾸지 않는다. 머리말은 본문 맨 위에, `## Changes`는 맨 끝에 글자로 쓴다. 쓸 수 없으면 원천 규칙의 짝 파일(`.meta.md`)을 쓴다.
+- **고칠 때는 있던 파일의 내용을 바꾼다.** 도구가 내용을 바꾸지 못해 새 파일로 올려야 하면, `id`와 `## Changes`를 그대로 옮긴 새 파일을 올리고 예전 파일은 `_archive/_to-delete/`로 옮긴 뒤 알린다. 예전 파일을 옮길 수 없으면 새 파일을 올리지 말고 사람에게 묻는다.
 - 드라이브의 버전 기록은 참고로만 쓴다. 판 기록의 기준은 문서 안 `## Changes`다.
 
 ## 범위
@@ -22,3 +23,4 @@ applies_when: "storage: google-drive"
 ## Changes
 - 2026-12-20 | claude | create | DRIVE_RULES v1.3의 드라이브 전용 내용을 원천 규칙에서 분리 | #478da846264b
 - 2026-12-21 | claude | update | _obsidian을 관리 대상에서 뺀다고 확정(사람 결정) | #5f5a3dff5c87
+- 2026-12-24 | claude | update | 원천 규칙 3.0에 맞춤. 파일을 새로 올려 바꿔치기할 때 id와 이력을 지키는 규칙을 더함 | #99d421eaeac7
