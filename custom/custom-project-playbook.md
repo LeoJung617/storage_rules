@@ -13,6 +13,8 @@ applies_when: "folder: projects/"
 
 - 프로젝트의 단계와 문서 양식은 [project_playbook](https://github.com/LeoJung617/project_playbook)을 따른다. 설치하지 않은 에이전트는 그 저장소의 `AGENT_SETUP.md`를 읽고, 거기서 가리키는 `skills/playbook/SKILL.md`부터 시작한다.
 - 프로젝트 폴더는 `projects/<이름>/`이다. 플레이북이 기본으로 잡는 `docs/project/`를 이 안에 따로 만들지 않고, 아래 문서를 프로젝트 폴더에 바로 둔다. 하위 폴더는 전처럼 `drafts/`, `done/`, `assets/`를 쓴다.
+- 플레이북은 지시 파일의 `Documents` 줄을 보고 문서가 있는 폴더를 찾는다. 코드가 없는 프로젝트는 이 줄에 `docs/project/` 대신 프로젝트 폴더(`projects/<이름>/`)를 적는다. 코드가 있는 프로젝트는 이 줄에 코드 저장소의 문서 폴더를 적고, 사본이 있는 곳으로 `projects/<이름>/`을 적는다.
+- 플레이북은 저장소가 없으면 프로젝트 폴더에 git 저장소를 만들고 단계마다 커밋하라고 하지만, `projects/<이름>/` 안에는 git 저장소를 만들지 않는다. 코드가 없는 프로젝트는 커밋하는 대신 파일을 저장하고, 바뀐 내용을 문서 맨 끝 `## Changes`에 적는다.
 
 | 문서 | 담는 것 | 언제 두나 |
 |---|---|---|
@@ -35,3 +37,4 @@ applies_when: "folder: projects/"
 - 2026-12-20 | claude | create | DRIVE_RULES v1.3 3-4장·4-7장(프로젝트)을 원천 규칙에서 분리 | #72e3499cb4a3
 - 2026-12-24 | claude | update | 원천 규칙 3.0에 맞춤. 템플릿으로 만든 문서에서 빠지기 쉬운 칸을 분명히 적음 | #4e1d060f42f9
 - 2026-12-26 | claude | update | project_playbook 8.0.0에 맞춤(사람 요청). 문서 목록에 OPERATE.md와 지시 파일을 더하고, 문서마다 언제 두는지와 옛 문서를 다루는 법을 적음 | #0c8aaaa8cab5
+- 2026-12-26 | claude | update | project_playbook 8.0.1과 대조해 고침(사람 요청). Documents 줄에 적을 폴더와, 프로젝트 폴더 안에 git 저장소를 만들지 않는다는 것을 더함 | #d99e58c6cbd3
